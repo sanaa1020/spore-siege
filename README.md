@@ -35,7 +35,7 @@ Then open http://localhost:8000/ and click "Click to play". Stop the server with
 
 ## Links
 
-- itch.io page: sanaa1020.itch.io/spore-siege
+- itch.io page: https://sanaa1020.itch.io/spore-siege
 - GitHub repository: https://github.com/sanaa1020/spore-siege.git
 
 
