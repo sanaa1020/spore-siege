@@ -33,10 +33,23 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(20, 50, 25, 0.92);
+  background: #2f6b34;
   color: #fff3a0;
   text-align: center;
   cursor: pointer;
+}
+#gate .gate-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#gate .gate-box {
+  position: relative;
+  padding: 22px 36px;
+  border-radius: 14px;
+  background: rgba(20, 50, 25, 0.82);
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.4);
 }
 
 #gate h1 {

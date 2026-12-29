@@ -23,6 +23,12 @@ export function damageEnemy(state, e, amount) {
   }
   e.dead = true;
   state.kills++;
+  const heal = config.player.killHeal;
+  const pl = state.player;
+  if (state.kills % heal.every === 0 && pl.hp > 0) {
+    pl.hp = Math.min(pl.stats.maxHp, pl.hp + heal.amount);
+    burst(state, pl.x, pl.y, '#4af0a0', 10, 90, 0.5, 3);
+  }
   spawnGem(state, e.x, e.y, e.xp);
   burst(state, e.x, e.y, config.enemies[e.type].color, 12, 170, 0.5, 3);
   shake(state, config.fx.killShake.mag, config.fx.killShake.dur);

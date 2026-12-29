@@ -107,6 +107,8 @@ export function drawStart(ctx, best) {
   });
   text(ctx, `Dash through ${config.shockwave.absorbsNeeded} bullets to charge a shockwave.`, W / 2, 346, 16, '#e8f5e0', 'center', false);
   text(ctx, 'Level up to pick cursed cards: every benefit has a curse.', W / 2, 370, 16, '#e8f5e0', 'center', false);
+  const kh = config.player.killHeal;
+  text(ctx, `Every ${kh.every} kills heals Pip for ${kh.amount} HP.`, W / 2, 394, 16, '#9aff9a', 'center', false);
   text(ctx, 'Click or press Enter to start', W / 2, 440, 28, '#ffffff');
   text(ctx, bestLine(best), W / 2, 480, 16, '#ffe14a');
 }

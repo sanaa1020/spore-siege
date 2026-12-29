@@ -10,6 +10,55 @@
   <div id="game-wrap">
     <canvas id="game" width="960" height="540" tabindex="0"></canvas>
     <div id="gate">
+      <svg class="gate-art" viewBox="0 0 960 540" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <g id="shroom-purple">
+            <rect x="-5" y="0" width="10" height="22" rx="4" fill="#f3ecd0"/>
+            <path d="M-26 2 A26 26 0 0 1 26 2 Z" fill="#9b4fd1"/>
+            <circle cx="-10" cy="-10" r="4" fill="#f3e6ff"/><circle cx="8" cy="-14" r="3" fill="#f3e6ff"/><circle cx="14" cy="-4" r="2.5" fill="#f3e6ff"/>
+          </g>
+          <g id="shroom-teal">
+            <rect x="-5" y="0" width="10" height="22" rx="4" fill="#f3ecd0"/>
+            <path d="M-26 2 A26 26 0 0 1 26 2 Z" fill="#2fbfb0"/>
+            <circle cx="-9" cy="-11" r="4" fill="#e0fffb"/><circle cx="9" cy="-13" r="3" fill="#e0fffb"/><circle cx="2" cy="-3" r="2.5" fill="#e0fffb"/>
+          </g>
+          <g id="shroom-brown">
+            <rect x="-6" y="0" width="12" height="22" rx="4" fill="#f3ecd0"/>
+            <path d="M-28 2 A28 26 0 0 1 28 2 Z" fill="#8a5a33"/>
+            <circle cx="-11" cy="-9" r="4" fill="#f1d9b8"/><circle cx="7" cy="-14" r="3.5" fill="#f1d9b8"/><circle cx="14" cy="-3" r="2.5" fill="#f1d9b8"/>
+          </g>
+          <g id="flower-pink">
+            <g fill="#ff7fb0"><circle cx="0" cy="-9" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/></g>
+            <circle r="5" fill="#ffe14d"/>
+          </g>
+          <g id="flower-yellow">
+            <g fill="#ffe14d"><circle cx="0" cy="-9" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/></g>
+            <circle r="5" fill="#e8742a"/>
+          </g>
+          <g id="flower-blue">
+            <g fill="#8ab4ff"><circle cx="0" cy="-9" r="6"/><circle cx="9" cy="-3" r="6"/><circle cx="6" cy="8" r="6"/><circle cx="-6" cy="8" r="6"/><circle cx="-9" cy="-3" r="6"/></g>
+            <circle r="5" fill="#fff3a0"/>
+          </g>
+        </defs>
+        <rect width="960" height="540" fill="#2f6b34"/>
+        <rect y="400" width="960" height="140" fill="#3a7d3c"/>
+        <g fill="#4a9448" opacity="0.6"><ellipse cx="140" cy="470" rx="90" ry="14"/><ellipse cx="620" cy="500" rx="120" ry="16"/><ellipse cx="860" cy="440" rx="80" ry="12"/></g>
+        <use href="#flower-pink" x="60" y="70"/><use href="#flower-yellow" x="140" y="150" transform="scale(1.2)" />
+        <use href="#flower-blue" x="880" y="80"/><use href="#flower-pink" x="820" y="170"/>
+        <use href="#flower-yellow" x="300" y="60"/><use href="#flower-blue" x="680" y="55"/>
+        <use href="#flower-pink" x="40" y="330"/><use href="#flower-blue" x="925" y="320"/>
+        <use href="#flower-yellow" x="210" y="430"/><use href="#flower-pink" x="760" y="440"/>
+        <use href="#flower-blue" x="450" y="470"/><use href="#flower-yellow" x="95" y="500"/>
+        <use href="#shroom-purple" x="90" y="250" transform="translate(0 0)"/>
+        <use href="#shroom-teal" x="870" y="250"/>
+        <use href="#shroom-brown" x="170" y="380"/>
+        <use href="#shroom-purple" x="790" y="390"/>
+        <use href="#shroom-teal" x="330" y="470"/>
+        <use href="#shroom-brown" x="600" y="460"/>
+        <use href="#shroom-brown" x="60" y="130"/>
+        <use href="#shroom-purple" x="900" y="480"/>
+        <use href="#shroom-teal" x="500" y="80"/>
+      </svg>
       <div class="gate-box">
         <h1>Three Strikes: Spore Siege</h1>
         <p>Click to play</p>

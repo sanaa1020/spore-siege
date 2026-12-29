@@ -23,11 +23,12 @@ export const config = {
     speed: 210,
     radius: 12,
     hitInvuln: 0.8,
-    fireInterval: 0.4,
+    fireInterval: 0.6,
     bulletDamage: 10,
     tripleSpread: 12 * DEG,
     muzzle: 18,
     pickupRadius: 70,
+    killHeal: { every: 5, amount: 5 },
     dash: { time: 0.18, speed: 640, invuln: 0.35, cooldown: 2.0 },
   },
 
