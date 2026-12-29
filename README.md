@@ -51,8 +51,8 @@ This writes `dist/spore-siege.zip` containing only `index.html`, `style.css` and
 
 ## Links
 
-- itch.io page: _TODO: add link_
-- GitHub repository: _TODO: add link_
+- itch.io page: sanaa1020.itch.io/spore-siege
+- GitHub repository: https://github.com/sanaa1020/spore-siege.git
 
 
 ## Project layout
