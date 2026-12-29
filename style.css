@@ -1,0 +1,74 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #1d3b24;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: sans-serif;
+}
+
+#game-wrap {
+  position: relative;
+  width: 960px;
+  height: 540px;
+  background: #000;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  cursor: crosshair;
+}
+
+#gate {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(20, 50, 25, 0.92);
+  color: #fff3a0;
+  text-align: center;
+  cursor: pointer;
+}
+
+#gate h1 {
+  margin: 0 0 12px;
+  font-size: 40px;
+}
+
+#gate p {
+  margin: 0;
+  font-size: 28px;
+  color: #fff;
+}
+
+#buttons {
+  position: absolute;
+  right: 30px;
+  bottom: 30px;
+  display: flex;
+  gap: 6px;
+}
+
+#buttons button {
+  font: bold 12px sans-serif;
+  padding: 4px 8px;
+  border: 2px solid #3a2a14;
+  border-radius: 4px;
+  background: #f3ecd0;
+  color: #3a2a14;
+  cursor: pointer;
+}
+
+#buttons button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
