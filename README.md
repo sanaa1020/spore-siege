@@ -33,22 +33,6 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000/ and click "Click to play". Stop the server with Ctrl+C.
 
-## Build the itch.io zip
-
-```sh
-node scripts/build-zip.mjs
-```
-
-This writes `dist/spore-siege.zip` containing only `index.html`, `style.css` and `src/*.js`, with `index.html` at the zip root. Requires Node 18 or newer.
-
-## Upload to itch.io
-
-1. Run `node scripts/build-zip.mjs`.
-2. On itch.io, create a new project and set **Kind of project** to **HTML**.
-3. Upload `dist/spore-siege.zip` and tick **This file will be played in the browser**.
-4. Set the viewport size to **960 x 540**. Optionally enable the fullscreen button in the embed options.
-5. Set visibility to **Public** and save.
-
 ## Links
 
 - itch.io page: sanaa1020.itch.io/spore-siege
