@@ -2,7 +2,7 @@
 
 ## Concept
 
-Pip, a tiny gardener with a straw hat, goggles and a seed blaster, defends a walled garden against waves of angry mushrooms for five minutes. The twist: Pip's seeds ricochet off walls and tree stumps, and every bounce makes them hit harder, for enemies and for Pip. Level up to pick cursed cards: each one has a green benefit and a red curse.
+Pip, a tiny gardener with a straw hat, goggles and a seed blaster, defends a walled garden against waves of angry mushrooms for three minutes. The twist: Pip's seeds ricochet off walls and tree stumps, and every bounce makes them hit harder, for enemies and for Pip. Level up to pick cursed cards: each one has a green benefit and a red curse.
 
 Bullet colours: white (bounce 0, 1x damage, harmless to Pip), yellow (2x, 5 damage to Pip), orange (3x, 10 damage), red (5x, 20 damage). A bullet is removed on the hit after its third bounce, or after 6 seconds.
 

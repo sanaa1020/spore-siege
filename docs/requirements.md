@@ -4,7 +4,7 @@ All project documents live under `docs/`.
 
 ## Summary
 
-A browser-based 2D survival shooter inspired by Vampire Survivors. Pip, a tiny gardener (straw hat, goggles, seed blaster), survives 5 minutes against waves of angry mushrooms in a walled garden. Twist: Pip's bullets ricochet and can hurt Pip. The game is HTML5 Canvas plus vanilla JavaScript ES modules, needs no build step, and must run as a static game inside an itch.io iframe. All art, names and sounds are original (drawn in code, synthesized with Web Audio).
+A browser-based 2D survival shooter inspired by Vampire Survivors. Pip, a tiny gardener (straw hat, goggles, seed blaster), survives 3 minutes against waves of angry mushrooms in a walled garden. Twist: Pip's bullets ricochet and can hurt Pip. The game is HTML5 Canvas plus vanilla JavaScript ES modules, needs no build step, and must run as a static game inside an itch.io iframe. All art, names and sounds are original (drawn in code, synthesized with Web Audio).
 
 
 - A. "Tree stumps" are static round obstacles placed inside the arena at fixed positions. Walls are the arena border.
@@ -72,7 +72,7 @@ A browser-based 2D survival shooter inspired by Vampire Survivors. Pip, a tiny g
 - F26. Selecting a card applies it and resumes play. Max HP reduction clamps current HP to at least 1.
 
 ### Win, UI and feel
-- F27. Surviving 5:00 triggers victory.
+- F27. Surviving 3:00 triggers victory.
 - F28. Start screen with instructions and a "Click to play" prompt. HUD shows HP, XP, level, timer, kills, dash cooldown, shockwave charge. Game over and victory screens show stats (time, kills, level, absorbs, best).
 - F29. Best score is saved in localStorage; every access wrapped in try/catch; the game works if storage is unavailable.
 - F30. Bright garden visual style, particles, screen shake, hit flash.
@@ -123,7 +123,7 @@ A browser-based 2D survival shooter inspired by Vampire Survivors. Pip, a tiny g
 21. Spawn rate or enemy mix measurably increases between 0:30 and 4:00 (node check of spawner output).
 22. Killing enemies drops gems; collecting gems fills XP; level up pauses the game and shows 3 distinct cards, each with a green benefit line and a red curse line.
 23. Each of the six cards applies exactly the stated benefit and curse (node check of stat results).
-24. Surviving 300s shows the victory screen; Pip HP 0 shows game over; both show stats and best score.
+24. Surviving 180s shows the victory screen; Pip HP 0 shows game over; both show stats and best score.
 25. Best score persists across reloads; with `localStorage` throwing, the game still runs.
 26. Sound begins only after the first click; the mute button silences and un-silences effects.
 27. Particles, screen shake and hit flash are visible on hits and kills.

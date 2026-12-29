@@ -85,7 +85,7 @@ function bestLine(best) {
 export function drawStart(ctx, best) {
   dim(ctx, 0.75);
   text(ctx, 'Three Strikes: Spore Siege', W / 2, 82, 44, '#fff3a0');
-  text(ctx, 'Pip the gardener vs. the angry mushrooms. Survive 5:00!', W / 2, 112, 18, '#e8f5e0');
+  text(ctx, 'Pip the gardener vs. the angry mushrooms. Survive 3:00!', W / 2, 112, 18, '#e8f5e0');
   const lines = [
     'WASD / Arrows: move     Mouse: aim (Pip fires automatically)',
     'Space: dash (brief invulnerability, absorbs bullets)',

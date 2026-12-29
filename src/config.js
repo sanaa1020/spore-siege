@@ -16,7 +16,7 @@ export const config = {
     ],
   },
 
-  game: { winTime: 300, maxDt: 0.05 },
+  game: { winTime: 180, maxDt: 0.05 },
 
   player: {
     hp: 100,
